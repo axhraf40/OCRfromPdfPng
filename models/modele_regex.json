@@ -1,0 +1,82 @@
+{
+  "nb_tickets_entrainement": 681,
+  "date": {
+    "jj/mm/aaaa + mot-clé": {
+      "proposes": 270,
+      "corrects": 252,
+      "fiabilite": 0.9301
+    },
+    "jj mois aaaa": {
+      "proposes": 85,
+      "corrects": 78,
+      "fiabilite": 0.908
+    },
+    "jj/mm/aaaa": {
+      "proposes": 351,
+      "corrects": 286,
+      "fiabilite": 0.813
+    },
+    "jj mois aaaa + mot-clé": {
+      "proposes": 3,
+      "corrects": 3,
+      "fiabilite": 0.8
+    },
+    "aaaa/mm/jj + mot-clé": {
+      "proposes": 7,
+      "corrects": 6,
+      "fiabilite": 0.7778
+    },
+    "aaaa/mm/jj": {
+      "proposes": 5,
+      "corrects": 4,
+      "fiabilite": 0.7143
+    }
+  },
+  "total": {
+    "total payable": {
+      "proposes": 53,
+      "corrects": 47,
+      "fiabilite": 0.8727
+    },
+    "net total": {
+      "proposes": 78,
+      "corrects": 66,
+      "fiabilite": 0.8375
+    },
+    "total / amount due": {
+      "proposes": 3,
+      "corrects": 3,
+      "fiabilite": 0.8
+    },
+    "total arrondi": {
+      "proposes": 42,
+      "corrects": 34,
+      "fiabilite": 0.7955
+    },
+    "total amount": {
+      "proposes": 93,
+      "corrects": 70,
+      "fiabilite": 0.7474
+    },
+    "total incl. taxe": {
+      "proposes": 146,
+      "corrects": 106,
+      "fiabilite": 0.723
+    },
+    "total sales": {
+      "proposes": 153,
+      "corrects": 108,
+      "fiabilite": 0.7032
+    },
+    "total (seul)": {
+      "proposes": 1052,
+      "corrects": 654,
+      "fiabilite": 0.6214
+    },
+    "grand total": {
+      "proposes": 18,
+      "corrects": 6,
+      "fiabilite": 0.35
+    }
+  }
+}

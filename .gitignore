@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/*
+!outputs/.gitkeep
+!outputs/evaluation_test.csv
+!outputs/evaluation_eval.csv
+archive (4)/
+archive/
+*.docx
+~$*
